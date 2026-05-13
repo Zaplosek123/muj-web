@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="cs-cz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="nejjedovatejsi pavoukovci">
+    <meta name="author" content="Dominik Dienelt">
+    <meta name="keywords" content="nejjedovatejsi zvirata,...">
+    
+    <title>pavoukovci</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="shortcut icon" href="../scorpio.png">
+</head>
+<body>
+    <nav class="mobile-nav">
+        <i class="fa-solid fa-bars"></i>
+    </nav>
+    <!--navigace-->
+    <nav class="desktop">
+        <a href="../index.html"><i class="fa-solid fa-house"></i></a>
+        <a href="plazi.html">plazi</a>
+        <a href="pavoukovci.html" class="active">pavoukovci</a>
+        <a href="ryby.html">ryby</a>
+        <a href="mekkysi.html">mekkýši</a>
+        <a href="obojzivelnici.html">obojživelníci</a>
+        <a href="fotogalerie.html">fotogalerie</a>
+    </nav>
+<!--zahlavi-->
+<header>
+<img src="../img/jumping-spider_1920.jpg" alt="obrázek had" width="1920" height="736">
+<h1>pavoukovci</h1>
+</header>
+
+<!--hlavni obsah-->
+<main>
+    <article class="clearfix">
+    <section class="col-2">
+        <img src="../img/stir_460.jpg" alt="obrazek stir smrtonos" width="460" height="345">
+    </section>
+
+    <section class="col-2">
+        <h2>Štír smrtonoš - Leiurus quinquestriatus</h2>
+        <p>
+            Smrtonoš má nejúčinnější jed ze všech štírů, ale má ho jen malé zásoby. Bodnutí je velmi bolestivé. Na smrtonoše můžete narazit v suchých až pouštních oblastech Afriky (Alžírsko, Čad, Egypt, Etiopie, Libye, Mali, Niger, Somálsko, Súdán a Tunisko), Asie (Egypt, Izrael, Jordánsko, v některých částech Turecka, Kuvajt, Libanon, Omán, Katar, Saudská Arábie, Sýrie, Spojené arabské emiráty, Jemen).
+        </p>
+    </section>
+    </article>
+
+    <article class="clearfix">
+    <section class="col-2">
+        <img src="../img/WanderingSpider_460.jpg" alt="obrazek brazilsky poutni pavouk" width="460" height="345">
+    </section>
+
+    <section class="col-2">
+        <h2>Brazilský poutní pavouk - Phoneutria reidyi</h2>
+        <p>
+            Pavouci rodu reidyi drží rekord v počtu usmrcených osob pavouky. Žijí v pralesích amazonské nížiny Brazílie, Peru, Venezuely a Guyany. Do lidských příbytků se dostávají samci v momentě, kdy putují hledat samičky k páření. Nebo některé druhy se usídlily v zásilkách banánů do USA a Evropy, ale to už v dnešní době nehrozí díky chemickému očištění a následnému chlazení.
+        </p>
+    </section>
+    </article>
+
+    <article class="clearfix">
+    <section class="col-2">
+        <img src="../img/snovacka_460.jpg" alt="obrazek snovacka" width="460" height="345">
+    </section>
+
+    <section class="col-2">
+        <h2>Černá vdova - Snovačka jedovatá (Latrodectus mactans)</h2>
+        <p>
+            Černá vdova má jeden z nejúčinnějších jedů, silnější než jed chřestýše či kobry. Přičemž platí, že samičky jsou větší a obsahují více jedu. Jejím domovem je Severní a Střední Amerika a Austrálie. Díky dopravě byly zaznamenány také v Dánsku a Švédsku.
+        </p>
+    </section>
+    </article>
+    </main>
+    
+<!--zapati-->
+<footer class="clearfix">
+    <section class="col-2 right">
+        <img src="../img/avatar.jpg" alt="avatar">
+    </section>
+
+    <section class="col-2">
+        <a href="#top">
+            <i class="fa-solid fa-circle-arrow-up arrow"></i>
+        </a>
+        <p>
+            &copy; Zaplos, duben 2026
+        </p>
+     
+        <p>
+            <strong>Zdroj:</strong>
+            <a href="https://g.cz/hotovo-10-zvirat-v-cechach-ktera-vas-mohou-zabit/">
+                https://g.cz/hotovo-10-zvirat-v-cechach-ktera-vas-mohou-zabit/
+            </a>
+        </p>
+    </section>
+</footer>
+
+<script>
+    $(".mobile-nav").click(function(){
+        $("nav.desktop").slideToggle(1500)
+    });
+</script>
+</body>
+</html>

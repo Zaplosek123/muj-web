@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="cs-cz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fotogalerie zvířat">
+    <meta name="author" content="Dominik Dienelt">
+    <meta name="keywords" content="zvirata, fotogalerie">
+    <title>Fotogalerie</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="shortcut icon" href="../scorpio.png">
+</head>
+<body>
+<!--navigace mobil-->
+    <nav class="mobile-nav">
+        <i class="fa-solid fa-bars"></i>
+    </nav>
+<!--navigace-->
+    <nav class="desktop">
+        <a href="../index.html"><i class="fa-solid fa-house"></i></a>
+        <a href="plazi.html">plazi</a>
+        <a href="pavoukovci.html">pavoukovci</a>
+        <a href="ryby.html">ryby</a>
+        <a href="mekkysi.html">mekkýši</a>
+        <a href="obojzivelnici.html">obojživelníci</a>
+        <a href="fotogalerie.html" class="active">fotogalerie</a>
+    </nav>
+
+<!--hlavni obsah-->
+<main>
+    <section class="foto">
+        <img src="../img/fotogalerie/chobotnice_ skvrnita_460.jpg" alt="">
+        <img src="../img/fotogalerie/chobotnice_krouzek_460.jpg" alt="">
+        <img src="../img/fotogalerie/fletcherova_460.jpg" alt="">
+        <img src="../img/fotogalerie/homolice_460.jpg" alt="">
+        <img src="../img/fotogalerie/odranec_460.jpg" alt="">
+        <img src="../img/fotogalerie/pakobra_460.jpg" alt="">
+        <img src="../img/fotogalerie/pralesnicka_460.jpg" alt="">
+        <img src="../img/fotogalerie/ropusnice_460.jpg" alt="">
+        <img src="../img/fotogalerie/snovacka_460.jpg" alt="">
+        <img src="../img/fotogalerie/stir_460.jpg" alt="">
+        <img src="../img/fotogalerie/taipan_460.jpg" alt="">
+        <img src="../img/fotogalerie/WanderingSpider_460.jpg" alt="">
+        <img src="../img/fotogalerie/zmije_460.jpg" alt="">
+    </section>
+</main>
+
+
+<!--zapati-->
+<footer class="clearfix">
+    <section class="col-2 right">
+        <img src="../img/avatar.jpg" alt="avatar">
+    </section>
+
+    <section class="col-2">
+        <a href="#top">
+            <i class="fa-solid fa-circle-arrow-up arrow"></i>
+        </a>
+        <p>
+            &copy; Maty Zaplos, duben 2026
+
+        </p>
+        <address>
+            <a href="mailto:d.dienelt@student.nosch.cz">
+                d.dienelt@student.nosch.cz
+            </a>
+        </address>
+        <p>
+            <strong>Zdroj:</strong>
+            <a href="https://g.cz/hotovo-10-zvirat-v-cechach-ktera-vas-mohou-zabit/">
+                https://g.cz/hotovo-10-zvirat-v-cechach-ktera-vas-mohou-zabit/
+            </a>
+        </p>
+    </section>
+</footer>
+
+<script>
+    $(".mobile-nav").click(function(){
+        $("nav.desktop").slideToggle(1500)
+    });
+</script>
+</body>
+</html>
